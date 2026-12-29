@@ -13,22 +13,22 @@ New-Item -ItemType Directory -Path (Split-Path $dst -Parent) -Force | Out-Null
 Copy-Item (Join-Path $PSScriptRoot "datapack") $dst -Recurse -Force
 
 if ($WithTerralith) {
-    # Activate Tectonic's built-in Terratonic compatibility overlay so it layers cleanly above Terralith
-    $metaPath = Join-Path $dst "pack.mcmeta"
-    $meta = Get-Content $metaPath -Raw | ConvertFrom-Json
-    $entries = [System.Collections.ArrayList]@($meta.overlays.entries)
-    if (-not ($entries | Where-Object { $_.directory -eq "overlay.terratonic" })) {
-        $null = $entries.Add([PSCustomObject]@{
-            directory  = "overlay.terratonic"
-            formats    = @(1, 999)
-            max_format = 999
-            min_format = 1
-        })
-        $meta.overlays.entries = $entries.ToArray()
-        ($meta | ConvertTo-Json -Depth 12) | Set-Content -Path $metaPath -Encoding UTF8
+    # Flatten overlay.terratonic/data directly onto data/ so Horizon loads every Terratonic density function cleanly
+    $overlayData = Join-Path $dst "overlay.terratonic\data"
+    if (-not (Test-Path $overlayData)) {
+        throw "Missing overlay.terratonic/data in $dst"
     }
-    Write-Host "Installed Terratonic (Tectonic + Terralith compatibility overlay) to $dst"
+    Get-ChildItem $overlayData -Recurse -File | ForEach-Object {
+        $rel = $_.FullName.Substring($overlayData.Length).TrimStart('\', '/')
+        $target = Join-Path (Join-Path $dst "data") $rel
+        New-Item -ItemType Directory -Path (Split-Path $target -Parent) -Force | Out-Null
+        Copy-Item $_.FullName $target -Force
+    }
+    # Clean unused overlay directories out of the installed pack
+    Get-ChildItem $dst -Directory -Filter "overlay.*" | Remove-Item -Recurse -Force
+    Write-Host "Installed flattened Terratonic (Tectonic + Terralith compatibility) to $dst"
     Write-Host "Make sure Terralith is also installed in $(Join-Path $InstanceDir 'new-world-datapacks\terralith')"
 } else {
-    Write-Host "Installed Tectonic 26.3+ worldgen datapack to $dst"
+    Get-ChildItem $dst -Directory -Filter "overlay.*" | Remove-Item -Recurse -Force
+    Write-Host "Installed flattened Tectonic 26.4+ worldgen datapack to $dst"
 }
