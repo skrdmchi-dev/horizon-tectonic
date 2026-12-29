@@ -14,5 +14,12 @@ Works completely standalone — **no `physblock` or Create required**, and compa
 ```
 Existing worlds keep their current terrain; any newly created world automatically enables `[file/tectonic (world)]`.
 
+### Using with Terralith (Terratonic combo)
+To run Tectonic's mountains/rivers together with Terralith's 100+ biomes, install Terralith via `horizon-terralith`, then run:
+```powershell
+.\install-datapack.ps1 -InstanceDir "$env:APPDATA\horizon\instances\<your-instance>" -WithTerralith
+```
+This installs `terratonic` (activating `overlay.terratonic` layered above `terralith`).
+
 ## License
 MIT License — original Tectonic by Apollo (`https://github.com/Apollounknowndev/tectonic`).
