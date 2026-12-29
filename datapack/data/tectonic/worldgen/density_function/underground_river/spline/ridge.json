@@ -1,0 +1,14 @@
+{
+  "input": {
+    "left": 1,
+    "right": {
+      "left": "tectonic:underground_river/noise/roof_sharpness",
+      "right": "tectonic:noise/continent/ridges_folded",
+      "type": "minecraft:mul"
+    },
+    "type": "minecraft:add"
+  },
+  "max": 1,
+  "min": 0,
+  "type": "minecraft:clamp"
+}

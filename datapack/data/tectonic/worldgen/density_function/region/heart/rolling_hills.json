@@ -1,0 +1,13 @@
+{
+  "left": "tectonic:__constants/rolling_hills",
+  "right": {
+    "input": {
+      "noise": "tectonic:region/heart/rolling_hills",
+      "type": "minecraft:noise",
+      "xz_scale": 0.2,
+      "y_scale": 0
+    },
+    "type": "minecraft:abs"
+  },
+  "type": "minecraft:mul"
+}

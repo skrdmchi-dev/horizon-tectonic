@@ -1,0 +1,75 @@
+{
+  "left": -0.3,
+  "right": {
+    "left": {
+      "axis": "y",
+      "from_coordinate": 0,
+      "from_value": 2,
+      "to_coordinate": 64,
+      "to_value": 0.5,
+      "type": "minecraft:gradient"
+    },
+    "right": {
+      "left": {
+        "left": {
+          "left": 2,
+          "right": {
+            "noise": "tectonic:ocean1",
+            "type": "minecraft:noise",
+            "xz_scale": 0.25,
+            "y_scale": 0
+          },
+          "type": "minecraft:mul"
+        },
+        "right": {
+          "noise": "tectonic:ocean1",
+          "type": "minecraft:noise",
+          "xz_scale": 1,
+          "y_scale": 4
+        },
+        "type": "minecraft:add"
+      },
+      "right": {
+        "left": 0,
+        "right": {
+          "left": {
+            "left": 1,
+            "right": {
+              "left": -6,
+              "right": {
+                "input": {
+                  "noise": "tectonic:ocean2",
+                  "type": "minecraft:noise",
+                  "xz_scale": 0.1,
+                  "y_scale": 0
+                },
+                "type": "minecraft:abs"
+              },
+              "type": "minecraft:mul"
+            },
+            "type": "minecraft:add"
+          },
+          "right": {
+            "left": -0.3,
+            "right": {
+              "left": 1.5,
+              "right": {
+                "noise": "tectonic:ocean2",
+                "type": "minecraft:noise",
+                "xz_scale": 4,
+                "y_scale": 2
+              },
+              "type": "minecraft:mul"
+            },
+            "type": "minecraft:add"
+          },
+          "type": "minecraft:min"
+        },
+        "type": "minecraft:max"
+      },
+      "type": "minecraft:add"
+    },
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:add"
+}

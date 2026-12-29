@@ -1,0 +1,5 @@
+{
+  "dimension_type": "minecraft:overworld",
+  "noise_settings": "minecraft:overworld",
+  "type": "tectonic:set_height_limits"
+}

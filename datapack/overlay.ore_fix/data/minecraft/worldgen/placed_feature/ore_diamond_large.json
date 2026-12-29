@@ -1,0 +1,19 @@
+{
+  "feature": "minecraft:ore_diamond_large",
+  "placement": [
+    {
+      "biased_to_bottom": true,
+      "count_per_section": 0.02,
+      "max_y": {
+        "absolute": 16
+      },
+      "type": "tectonic:height_stabilized_count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

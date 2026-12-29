@@ -1,0 +1,19 @@
+{
+  "feature": "minecraft:ore_lapis_buried",
+  "placement": [
+    {
+      "biased_to_bottom": false,
+      "count_per_section": 0.5,
+      "max_y": {
+        "absolute": 64
+      },
+      "type": "tectonic:height_stabilized_count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

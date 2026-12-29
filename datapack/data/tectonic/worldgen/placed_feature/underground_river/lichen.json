@@ -1,0 +1,44 @@
+{
+  "feature": "minecraft:glow_lichen",
+  "placement": [
+    {
+      "count": 32,
+      "type": "minecraft:count"
+    },
+    {
+      "height": {
+        "max_inclusive": {
+          "absolute": 80
+        },
+        "min_inclusive": {
+          "absolute": 48
+        },
+        "type": "minecraft:uniform",
+        "value": {
+          "max_inclusive": {
+            "absolute": 80
+          },
+          "min_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      "type": "minecraft:height_range"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "condition": {
+        "density_function": "tectonic:underground_river/parameters",
+        "max_inclusive": 1,
+        "min_inclusive": 1,
+        "type": "lithostitched:sample_density"
+      },
+      "type": "lithostitched:condition"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

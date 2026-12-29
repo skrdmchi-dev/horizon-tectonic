@@ -1,0 +1,172 @@
+{
+  "sequence": [
+    {
+      "density": {
+        "input": "minecraft:y",
+        "max_exclusive": 51.0,
+        "min_inclusive": 0.0,
+        "type": "minecraft:range_choice",
+        "when_in_range": {
+          "input": "minecraft:overworld/noise_router/vein_ridged",
+          "max_exclusive": 0.0,
+          "min_inclusive": -1000000.0,
+          "type": "minecraft:range_choice",
+          "when_in_range": {
+            "input": {
+              "left": {
+                "left": "minecraft:overworld/upgraded/vein_toggle",
+                "right": 0.4,
+                "type": "minecraft:sub"
+              },
+              "right": {
+                "left": {
+                  "left": {
+                    "input": {
+                      "left": {
+                        "left": 50.0,
+                        "right": "minecraft:y",
+                        "type": "minecraft:sub"
+                      },
+                      "right": {
+                        "left": "minecraft:y",
+                        "right": 0.0,
+                        "type": "minecraft:sub"
+                      },
+                      "type": "minecraft:min"
+                    },
+                    "max": 20.0,
+                    "min": 0.0,
+                    "type": "minecraft:clamp"
+                  },
+                  "right": 0.01,
+                  "type": "minecraft:mul"
+                },
+                "right": -0.2,
+                "type": "minecraft:add"
+              },
+              "type": "minecraft:add"
+            },
+            "max_exclusive": 1000000.0,
+            "min_inclusive": 0.0,
+            "type": "minecraft:range_choice",
+            "when_in_range": 0.7,
+            "when_out_of_range": -1.0
+          },
+          "when_out_of_range": -1.0
+        },
+        "when_out_of_range": -1.0
+      },
+      "filler_block": "minecraft:granite",
+      "filler_gap": {
+        "left": -0.3,
+        "right": "minecraft:overworld/noise_router/vein_gap",
+        "type": "minecraft:sub"
+      },
+      "ore_block": "minecraft:copper_ore",
+      "raw_ore_block": "minecraft:raw_copper_block",
+      "raw_ore_chance": 0.02,
+      "richness": {
+        "left": {
+          "input": {
+            "input": "minecraft:overworld/upgraded/vein_toggle",
+            "type": "minecraft:abs"
+          },
+          "max": 0.6,
+          "min": 0.4,
+          "type": "minecraft:clamp"
+        },
+        "right": -0.3,
+        "type": "minecraft:add"
+      },
+      "type": "minecraft:ore_vein"
+    },
+    {
+      "density": {
+        "input": "minecraft:y",
+        "max_exclusive": -7.0,
+        "min_inclusive": -60.0,
+        "type": "minecraft:range_choice",
+        "when_in_range": {
+          "input": "minecraft:overworld/noise_router/vein_ridged",
+          "max_exclusive": 0.0,
+          "min_inclusive": -1000000.0,
+          "type": "minecraft:range_choice",
+          "when_in_range": {
+            "input": {
+              "left": {
+                "left": {
+                  "input": "minecraft:overworld/upgraded/vein_toggle",
+                  "type": "minecraft:negate"
+                },
+                "right": 0.4,
+                "type": "minecraft:sub"
+              },
+              "right": {
+                "left": {
+                  "left": {
+                    "input": {
+                      "left": {
+                        "left": -8.0,
+                        "right": "minecraft:y",
+                        "type": "minecraft:sub"
+                      },
+                      "right": {
+                        "left": "minecraft:y",
+                        "right": -60.0,
+                        "type": "minecraft:sub"
+                      },
+                      "type": "minecraft:min"
+                    },
+                    "max": 20.0,
+                    "min": 0.0,
+                    "type": "minecraft:clamp"
+                  },
+                  "right": 0.01,
+                  "type": "minecraft:mul"
+                },
+                "right": -0.2,
+                "type": "minecraft:add"
+              },
+              "type": "minecraft:add"
+            },
+            "max_exclusive": 1000000.0,
+            "min_inclusive": 0.0,
+            "type": "minecraft:range_choice",
+            "when_in_range": 0.7,
+            "when_out_of_range": -1.0
+          },
+          "when_out_of_range": -1.0
+        },
+        "when_out_of_range": -1.0
+      },
+      "filler_block": "minecraft:tuff",
+      "filler_gap": {
+        "left": -0.3,
+        "right": "minecraft:overworld/noise_router/vein_gap",
+        "type": "minecraft:sub"
+      },
+      "ore_block": "minecraft:deepslate_iron_ore",
+      "raw_ore_block": "minecraft:raw_iron_block",
+      "raw_ore_chance": 0.02,
+      "richness": {
+        "left": {
+          "input": {
+            "input": "minecraft:overworld/upgraded/vein_toggle",
+            "type": "minecraft:abs"
+          },
+          "max": 0.6,
+          "min": 0.4,
+          "type": "minecraft:clamp"
+        },
+        "right": -0.3,
+        "type": "minecraft:add"
+      },
+      "type": "minecraft:ore_vein"
+    },
+    {
+      "rules": "clifftree:clifftree",
+      "type": "lithostitched:reference"
+    }
+  ],
+  "type": "minecraft:sequence"
+}

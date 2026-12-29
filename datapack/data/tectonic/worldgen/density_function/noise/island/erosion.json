@@ -1,0 +1,14 @@
+{
+  "input": {
+    "input": {
+      "input": "tectonic:noise/raw_islands",
+      "max_exclusive": -0.4,
+      "min_inclusive": -64,
+      "type": "minecraft:range_choice",
+      "when_in_range": "tectonic:noise/continent/erosion",
+      "when_out_of_range": -0.55
+    },
+    "type": "minecraft:cache"
+  },
+  "type": "minecraft:cache"
+}

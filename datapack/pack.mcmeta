@@ -1,0 +1,183 @@
+{
+  "fabric:overlays": {
+    "entries": [
+      {
+        "condition": {
+          "condition": "tectonic:config",
+          "key": "no_carvers"
+        },
+        "directory": "overlay.no_carvers"
+      },
+      {
+        "condition": {
+          "condition": "tectonic:config",
+          "key": "ore_fix"
+        },
+        "directory": "overlay.ore_fix"
+      },
+      {
+        "condition": {
+          "condition": "tectonic:config",
+          "key": "ultrasmooth"
+        },
+        "directory": "overlay.ultrasmooth"
+      },
+      {
+        "condition": {
+          "condition": "fabric:all_mods_loaded",
+          "values": [
+            "terralith"
+          ]
+        },
+        "directory": "overlay.terratonic"
+      },
+      {
+        "condition": {
+          "condition": "fabric:any_mods_loaded",
+          "values": [
+            "mr_clifftree",
+            "clifftree"
+          ]
+        },
+        "directory": "overlay.clifftree"
+      }
+    ]
+  },
+  "neoforge:overlays": {
+    "entries": [
+      {
+        "directory": "overlay.no_carvers",
+        "formats": [
+          1,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 1,
+        "neoforge:conditions": [
+          {
+            "key": "no_carvers",
+            "type": "tectonic:config"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.ore_fix",
+        "formats": [
+          1,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 1,
+        "neoforge:conditions": [
+          {
+            "key": "ore_fix",
+            "type": "tectonic:config"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.ultrasmooth",
+        "formats": [
+          1,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 1,
+        "neoforge:conditions": [
+          {
+            "key": "ultrasmooth",
+            "type": "tectonic:config"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.terratonic",
+        "formats": [
+          1,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 1,
+        "neoforge:conditions": [
+          {
+            "modid": "terralith",
+            "type": "neoforge:mod_loaded"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.clifftree",
+        "formats": [
+          1,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 1,
+        "neoforge:conditions": [
+          {
+            "modid": "mr_clifftree",
+            "type": "neoforge:mod_loaded"
+          }
+        ]
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay.mod",
+        "formats": [
+          1,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 1
+      },
+      {
+        "directory": "overlay.1_21_9_mod",
+        "formats": [
+          82,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 82
+      },
+      {
+        "directory": "overlay.1_21_9",
+        "formats": [
+          82,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 82
+      },
+      {
+        "directory": "overlay.26_2",
+        "formats": [
+          107,
+          999
+        ],
+        "max_format": 999,
+        "min_format": 107
+      }
+    ]
+  },
+  "pack": {
+    "description": [
+      "Made with ",
+      {
+        "color": "red",
+        "text": "<3"
+      },
+      " by ",
+      {
+        "color": "#b891ff",
+        "text": "Apollo"
+      },
+      "\n"
+    ],
+    "max_format": 121,
+    "min_format": 121,
+    "pack_format": 121
+  }
+}

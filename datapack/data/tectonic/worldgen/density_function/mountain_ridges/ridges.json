@@ -1,0 +1,20 @@
+{
+  "input": {
+    "axis": "y",
+    "coordinate": 0,
+    "input": {
+      "input": {
+        "left": "tectonic:mountain_ridges/noiseshift/base",
+        "right": {
+          "left": 0.6,
+          "right": "tectonic:mountain_ridges/shifteddetail",
+          "type": "minecraft:mul"
+        },
+        "type": "minecraft:add"
+      },
+      "type": "minecraft:cache"
+    },
+    "type": "minecraft:slice"
+  },
+  "type": "minecraft:cache"
+}

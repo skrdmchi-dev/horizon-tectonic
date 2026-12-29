@@ -1,0 +1,30 @@
+{
+  "left": -11,
+  "right": {
+    "left": {
+      "axis": "y",
+      "from_coordinate": 64,
+      "from_value": 0,
+      "to_coordinate": 80,
+      "to_value": -10,
+      "type": "minecraft:gradient"
+    },
+    "right": {
+      "input": {
+        "left": 0.3,
+        "right": {
+          "noise": "tectonic:underground_river/roof_sharpness",
+          "type": "minecraft:noise",
+          "xz_scale": 0.6,
+          "y_scale": 0
+        },
+        "type": "minecraft:add"
+      },
+      "max": 1,
+      "min": 0,
+      "type": "minecraft:clamp"
+    },
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:add"
+}

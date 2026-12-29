@@ -1,0 +1,18 @@
+{
+  "left": "tectonic:__constants/jungle_pillars",
+  "right": {
+    "left": 1.7,
+    "right": {
+      "left": -0.35,
+      "right": {
+        "noise": "tectonic:region/heart/jungle_pillar",
+        "type": "minecraft:noise",
+        "xz_scale": 8,
+        "y_scale": 0
+      },
+      "type": "minecraft:add"
+    },
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:mul"
+}

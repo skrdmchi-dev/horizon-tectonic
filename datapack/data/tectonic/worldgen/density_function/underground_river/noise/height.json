@@ -1,0 +1,17 @@
+{
+  "input": {
+    "left": "tectonic:underground_river/noise/height_additive",
+    "right": {
+      "left": 0.03,
+      "right": {
+        "noise": "tectonic:underground_river/height",
+        "type": "minecraft:noise",
+        "xz_scale": 0.5,
+        "y_scale": 1.6
+      },
+      "type": "minecraft:mul"
+    },
+    "type": "minecraft:add"
+  },
+  "type": "minecraft:cache"
+}

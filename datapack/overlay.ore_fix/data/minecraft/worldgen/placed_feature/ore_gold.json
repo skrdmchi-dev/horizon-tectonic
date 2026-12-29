@@ -1,0 +1,19 @@
+{
+  "feature": "minecraft:ore_gold_buried",
+  "placement": [
+    {
+      "biased_to_bottom": false,
+      "count_per_section": 0.66,
+      "max_y": {
+        "absolute": 32
+      },
+      "type": "tectonic:height_stabilized_count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

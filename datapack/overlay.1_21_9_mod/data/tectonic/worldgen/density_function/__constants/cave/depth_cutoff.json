@@ -1,0 +1,26 @@
+{
+  "input": {
+    "left": {
+      "input": {
+        "input": 0.1,
+        "max": 64,
+        "min": 0.001,
+        "type": "minecraft:clamp"
+      },
+      "type": "minecraft:reciprocal"
+    },
+    "right": {
+      "left": "tectonic:depth",
+      "right": {
+        "left": -1,
+        "right": 0.1,
+        "type": "minecraft:mul"
+      },
+      "type": "minecraft:add"
+    },
+    "type": "minecraft:mul"
+  },
+  "max": 1,
+  "min": 0,
+  "type": "minecraft:clamp"
+}

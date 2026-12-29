@@ -1,0 +1,60 @@
+{
+  "left": {
+    "left": {
+      "input": {
+        "left": 0.64,
+        "right": {
+          "cell_size_xz": 4,
+          "cell_size_y": 8,
+          "input": {
+            "input": {
+              "left": 0.1,
+              "right": {
+                "left": "tectonic:__constants/slope_lower",
+                "right": {
+                  "left": -0.1,
+                  "right": {
+                    "left": -1,
+                    "right": {
+                      "left": "tectonic:__constants/slope_upper",
+                      "right": {
+                        "left": 1,
+                        "right": {
+                          "left": "tectonic:base_terrain",
+                          "right": "tectonic:caves",
+                          "type": "minecraft:min"
+                        },
+                        "type": "minecraft:add"
+                      },
+                      "type": "minecraft:mul"
+                    },
+                    "type": "minecraft:add"
+                  },
+                  "type": "minecraft:add"
+                },
+                "type": "minecraft:mul"
+              },
+              "type": "minecraft:add"
+            },
+            "type": "minecraft:blend_density"
+          },
+          "type": "minecraft:interpolated"
+        },
+        "type": "minecraft:mul"
+      },
+      "type": "minecraft:squeeze"
+    },
+    "right": "tectonic:cave/noodle",
+    "type": "minecraft:min"
+  },
+  "right": {
+    "left": {
+      "left": 0.0002,
+      "right": "tectonic:underground_river/total",
+      "type": "minecraft:min"
+    },
+    "right": "tectonic:lava_tunnel/total",
+    "type": "minecraft:add"
+  },
+  "type": "minecraft:add"
+}

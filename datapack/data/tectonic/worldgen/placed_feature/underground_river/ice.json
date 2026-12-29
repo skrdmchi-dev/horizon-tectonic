@@ -1,0 +1,66 @@
+{
+  "feature": "tectonic:underground_river/ice",
+  "placement": [
+    {
+      "count": 24,
+      "type": "minecraft:count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "height": {
+        "absolute": 62
+      },
+      "type": "minecraft:height_range"
+    },
+    {
+      "condition": {
+        "density_function": "tectonic:underground_river/parameters",
+        "max_inclusive": 1,
+        "min_inclusive": 1,
+        "type": "lithostitched:sample_density"
+      },
+      "type": "lithostitched:condition"
+    },
+    {
+      "count": 144,
+      "type": "minecraft:count"
+    },
+    {
+      "type": "minecraft:offset",
+      "x": {
+        "max_inclusive": 8,
+        "min_inclusive": 0,
+        "type": "minecraft:uniform"
+      },
+      "y": 0,
+      "z": {
+        "max_inclusive": 8,
+        "min_inclusive": 0,
+        "type": "minecraft:uniform"
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": {
+        "max_inclusive": 0,
+        "min_inclusive": -8,
+        "type": "minecraft:uniform"
+      },
+      "y": 0,
+      "z": {
+        "max_inclusive": 0,
+        "min_inclusive": -8,
+        "type": "minecraft:uniform"
+      }
+    },
+    {
+      "predicate": {
+        "fluids": "minecraft:water",
+        "type": "minecraft:matching_fluids"
+      },
+      "type": "minecraft:block_predicate_filter"
+    }
+  ]
+}

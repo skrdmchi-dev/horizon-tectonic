@@ -1,0 +1,15 @@
+{
+  "input": {
+    "input": {
+      "left": 1,
+      "right": {
+        "left": -1,
+        "right": "tectonic:island_selector",
+        "type": "minecraft:mul"
+      },
+      "type": "minecraft:add"
+    },
+    "type": "minecraft:cache"
+  },
+  "type": "minecraft:cache"
+}

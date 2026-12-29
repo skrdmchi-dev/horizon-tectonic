@@ -1,0 +1,9 @@
+{
+  "left": "tectonic:mountain_ridges/noiseshift/base",
+  "right": {
+    "left": -1,
+    "right": "tectonic:mountain_ridges/noiseshift/shiftz",
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:add"
+}

@@ -1,0 +1,22 @@
+{
+  "noise": "tectonic:mountain_ridges/detailed",
+  "shift_x": {
+    "left": {
+      "input": "tectonic:mountain_ridges/noiseshift/slopex",
+      "type": "minecraft:abs"
+    },
+    "right": 3000,
+    "type": "minecraft:mul"
+  },
+  "shift_z": {
+    "left": {
+      "input": "tectonic:mountain_ridges/noiseshift/slopez",
+      "type": "minecraft:abs"
+    },
+    "right": 3000,
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:noise",
+  "xz_scale": 2,
+  "y_scale": 0
+}

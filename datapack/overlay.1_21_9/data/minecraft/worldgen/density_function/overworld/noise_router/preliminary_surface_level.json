@@ -1,0 +1,19 @@
+{
+  "cell_height": 8,
+  "density": {
+    "left": -0.390625,
+    "right": "minecraft:overworld/noise_router/initial_density_without_jaggedness",
+    "type": "minecraft:add"
+  },
+  "lower_bound": -64,
+  "type": "minecraft:find_top_surface",
+  "upper_bound": {
+    "left": 128,
+    "right": {
+      "left": 128,
+      "right": "tectonic:__constants/max_offset",
+      "type": "minecraft:mul"
+    },
+    "type": "minecraft:add"
+  }
+}

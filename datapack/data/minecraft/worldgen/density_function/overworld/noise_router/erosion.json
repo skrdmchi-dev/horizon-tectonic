@@ -1,0 +1,5 @@
+{
+  "left": "tectonic:biome_parameter/erosion",
+  "right": 0,
+  "type": "minecraft:add"
+}

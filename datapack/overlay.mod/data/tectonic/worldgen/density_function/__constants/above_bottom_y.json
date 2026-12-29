@@ -1,0 +1,9 @@
+{
+  "left": "minecraft:y",
+  "right": {
+    "left": -1,
+    "right": -64,
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:add"
+}

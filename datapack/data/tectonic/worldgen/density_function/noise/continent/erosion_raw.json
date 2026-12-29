@@ -1,0 +1,9 @@
+{
+  "input": {
+    "axis": "y",
+    "coordinate": 0,
+    "input": "tectonic:__constants/noise/erosion",
+    "type": "minecraft:slice"
+  },
+  "type": "minecraft:cache"
+}

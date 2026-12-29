@@ -1,0 +1,52 @@
+{
+  "input": {
+    "axis": "y",
+    "coordinate": 0,
+    "input": {
+      "left": {
+        "left": {
+          "left": {
+            "left": "tectonic:__constants/noise/island_a",
+            "right": "tectonic:__constants/noise/island_b",
+            "type": "minecraft:max"
+          },
+          "right": 0.05,
+          "type": "minecraft:add"
+        },
+        "right": {
+          "spline": {
+            "coordinate": "tectonic:noise/raw_continents",
+            "points": [
+              {
+                "derivative": 0,
+                "location": -0.8,
+                "value": 0.7
+              },
+              {
+                "derivative": -1,
+                "location": -0.8,
+                "value": 0.7
+              },
+              {
+                "derivative": -2.5,
+                "location": -0.5,
+                "value": 0
+              },
+              {
+                "derivative": 0,
+                "location": -0.5,
+                "value": 0
+              }
+            ]
+          },
+          "type": "minecraft:spline"
+        },
+        "type": "minecraft:mul"
+      },
+      "right": -0.7,
+      "type": "minecraft:add"
+    },
+    "type": "minecraft:slice"
+  },
+  "type": "minecraft:cache"
+}
