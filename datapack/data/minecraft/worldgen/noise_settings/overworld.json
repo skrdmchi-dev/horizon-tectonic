@@ -24,15 +24,10 @@
     "surface_level": "minecraft:overworld/noise_router/preliminary_surface_level"
   },
   "default_block": "minecraft:stone",
-  "default_fluid": {
-    "id": "minecraft:water",
-    "properties": {
-      "level": "0"
-    }
-  },
+  "default_fluid": "minecraft:water",
   "disable_mob_generation": false,
   "legacy_random_source": false,
-  "material_rule": "minecraft:overworld/upgraded/material_rule",
+  "material_rule": "minecraft:overworld",
   "noise": {
     "height": 384,
     "min_y": -64
