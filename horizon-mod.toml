@@ -1,6 +1,6 @@
 id = "tectonic"
 name = "Tectonic"
-version = "3.0.21"
+version = "3.0.22"
 description = "Sweeping tectonic mountain ranges, deep oceans, underground rivers, and realistic terrain shaping for Horizon (standalone — no physblock required)."
 authors = ["Apollo (original)", "Create Rustified contributors (Horizon port)"]
 license = "MIT"
@@ -12,5 +12,5 @@ ported_from = { id = "tectonic", version = "3.0.19", license = "MIT", url = "htt
 
 [native]
 game = "26.4.1"
-horizon = "a397caeaceaf33013856fcc42e439022effa5edb"
+horizon = "0632bb989214233e82dcd837950a521c15d97d02"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
