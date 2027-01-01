@@ -1,6 +1,6 @@
 id = "tectonic"
 name = "Tectonic"
-version = "3.0.22"
+version = "3.0.23"
 description = "Sweeping tectonic mountain ranges, deep oceans, underground rivers, and realistic terrain shaping for Horizon (standalone — no physblock required)."
 authors = ["Apollo (original)", "Create Rustified contributors (Horizon port)"]
 license = "MIT"
